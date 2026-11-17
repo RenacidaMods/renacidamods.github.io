@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fatal Racing (Whiplash) on a modern PC: 4K, widescreen and high frame rates | RenacidaMods</title>
-<meta name="description" content="How to play Fatal Racing (Whiplash in North America) on a modern PC: the free ROLLER rebuild runs it at up to 4K, in Hor+ widescreen, at high frame rates with CD music, using your own copy of the game.">
+<meta name="description" content="How to play Fatal Racing (Whiplash in North America) on a modern PC: the free ROLLER rebuild runs it at up to 4K, in Hor+ widescreen, with CD music, and FAT3D, built on ROLLER, adds HD textures and real lighting. Uses your own copy of the game.">
 <link rel="canonical" href="https://renacidamods.edparker.uk/fatal-racing/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css?v=2">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="RenacidaMods">
 <meta property="og:title" content="Fatal Racing (Whiplash) on a modern PC: 4K, widescreen and high frame rates">
-<meta property="og:description" content="The free ROLLER rebuild runs Fatal Racing at up to 4K, Hor+ widescreen and high frame rates, with CD music, from your own copy of the game.">
+<meta property="og:description" content="The free ROLLER rebuild runs Fatal Racing at up to 4K in widescreen with CD music. FAT3D, built on ROLLER, adds HD textures, real lighting and shadows. Uses your own copy of the game.">
 <meta property="og:url" content="https://renacidamods.edparker.uk/fatal-racing/">
 <meta property="og:image" content="https://renacidamods.edparker.uk/share.png?v=3">
 <meta property="og:image:width" content="1200">
@@ -28,7 +28,7 @@
       "name": "Fatal Racing (Whiplash) on a modern PC: 4K, widescreen and high frame rates",
       "inLanguage": "en-GB",
       "datePublished": "2026-10-26",
-      "dateModified": "2026-10-26",
+      "dateModified": "2026-11-17",
       "isPartOf": { "@id": "https://renacidamods.edparker.uk/#website" },
       "author": { "@id": "https://renacidamods.edparker.uk/#ed" },
       "about": {
@@ -67,6 +67,11 @@
           "@type": "Question",
           "name": "Can I play Fatal Racing in a browser?",
           "acceptedAnswer": { "@type": "Answer", "text": "Yes. ROLLER also runs in a web browser at fatal.racing, with the free Whiplash demo or a disc image of your own copy." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is FAT3D?",
+          "acceptedAnswer": { "@type": "Answer", "text": "FAT3D is the RenacidaMods update of Fatal Racing, built on ROLLER by FatalDecomp. It adds support for HD texture packs, render scales up to 5x and a full-screen-resolution option, sun shading, ambient occlusion, a sky gradient with soft clouds, real car shadows, environment-mapped reflections on the cars, HUD scaling and CD music from MP3. Each has its own setting on the GPU renderer. It's in progress, with no release yet, and needs your own copy of the game." }
         }
       ]
     }
@@ -90,14 +95,39 @@
 
 <main>
   <div class="wrap">
-    <p class="muted small">Gremlin Interactive, 1995 · Called Whiplash in North America · Updated 26 October 2026</p>
+    <p class="muted small">Gremlin Interactive, 1995 · Called Whiplash in North America · Updated 17 November 2026</p>
     <h1>Fatal Racing on a modern PC: 4K, widescreen and high frame rates</h1>
 
     <div class="answer">
       <p><strong>Short answer:</strong> play it with <a href="https://github.com/FatalDecomp/ROLLER">ROLLER</a>, a free open source rebuild of the game by the FatalDecomp team, using a disc image of your own retail DOS copy.</p>
       <p>It brings <strong>up to 4K</strong>, <strong>Hor+ widescreen</strong>, <strong>high frame rates at the correct game speed</strong>, anti-aliasing and the <strong>original CD music</strong>, on Windows, Linux, macOS and Android.</p>
       <p><a class="button" href="https://github.com/FatalDecomp/ROLLER/releases">Get ROLLER on GitHub</a></p>
+      <p><strong>Coming next:</strong> <a href="#fat3d">FAT3D</a>, the RenacidaMods update built on ROLLER, with HD textures, real lighting and shadows.</p>
     </div>
+
+    <h2 id="fat3d">FAT3D: Fatal Racing, tuned for modern PCs</h2>
+    <p><span class="tag">In progress</span></p>
+    <p>FAT3D is the RenacidaMods update of Fatal Racing, <strong>built on ROLLER by FatalDecomp</strong>. The aim is Fatal Racing as it might have looked on a late 1990s 3D card, at today's resolutions and refresh rates. The name comes from FAT3D.EXE, the game's own first 3D-card version (the 3D Blaster patch).</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>What FAT3D adds</th><th>What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>HD textures</td><td>Loads HD texture packs: 4 times the detail of the original 64 x 64 tiles, for tracks, buildings, signs, cars and the menu pictures.</td></tr>
+          <tr><td>Sharper 3D view</td><td>Render scales of 4x and 5x, plus "Screen", which draws the 3D view at your window's full resolution (1:1 at 4K).</td></tr>
+          <tr><td>Real lighting</td><td>Sun shading on the track, walls, buildings and cars, and ambient occlusion (soft shadows where walls meet the road and in tunnels).</td></tr>
+          <tr><td>Sky</td><td>A sky gradient from a pale horizon to a deeper blue, with soft clouds.</td></tr>
+          <tr><td>Car shadows</td><td>Real shadows cast by the sun, with soft edges.</td></tr>
+          <tr><td>Car reflections</td><td>Environment-mapped reflections that slide across the paint as the car turns, with a sun glint. Cars darken in tunnels.</td></tr>
+          <tr><td>HUD</td><td>The HUD and track map can be scaled.</td></tr>
+          <tr><td>Music</td><td>Plays the CD soundtrack from MP3 files, for disc images without audio tracks.</td></tr>
+          <tr><td>Controls</td><td>An option for instant keyboard steering, like a gamepad stick.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Each one has its own setting on the GPU renderer, so you can mix the original look with the new one. Like ROLLER, FAT3D doesn't include the game: you'll need your own copy.</p>
+    <p>There's no release yet. <a href="https://github.com/RenacidaMods/FAT3D">Follow FAT3D on GitHub</a> to hear when there is.</p>
 
     <h2>What ROLLER gives you</h2>
     <div class="table-scroll">
@@ -158,11 +188,13 @@
       <p>No. You need your own retail copy of Fatal Racing or Whiplash.</p>
     </details>
 
-    <h2>What RenacidaMods is working on</h2>
-    <p>RenacidaMods is working on improvements to ROLLER for Fatal Racing. Nothing is released yet. Follow <a href="https://github.com/RenacidaMods">RenacidaMods on GitHub</a> to hear when it is.</p>
+    <details>
+      <summary>What is FAT3D?</summary>
+      <p>FAT3D is the RenacidaMods update of Fatal Racing, built on ROLLER by FatalDecomp. It adds support for HD texture packs, render scales up to 5x and a full-screen-resolution option, sun shading, ambient occlusion, a sky gradient with soft clouds, real car shadows, environment-mapped reflections on the cars, HUD scaling and CD music from MP3. Each has its own setting on the GPU renderer. It's <a href="#fat3d">in progress</a>, with no release yet, and needs your own copy of the game.</p>
+    </details>
 
     <h2>Credits</h2>
-    <p>All credit for ROLLER goes to <a href="https://github.com/FatalDecomp/ROLLER">the FatalDecomp team and contributors</a>. Fatal Racing was made by Gremlin Interactive.</p>
+    <p>All credit for ROLLER goes to <a href="https://github.com/FatalDecomp/ROLLER">the FatalDecomp team and contributors</a>. FAT3D only adds to their work. Fatal Racing was made by Gremlin Interactive.</p>
 
     <p><a class="button" href="https://ko-fi.com/renacidamods">Tip on Ko-fi</a></p>
   </div>
