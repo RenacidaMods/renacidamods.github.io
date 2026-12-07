@@ -67,6 +67,14 @@ h3 { font-size: 1.15rem; margin: 1.5rem 0 0.4rem; }
   border-radius: var(--radius);
   padding: 1.1rem 1.25rem;
 }
+.card { overflow: hidden; }
+.card-pic { display: block; margin: -1.1rem -1.25rem 0.9rem; }
+.card-pic img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.hero { margin: 1.25rem 0 0.5rem; }
+.hero img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }
+@media (max-width: 639px) { .hero img { aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 50%; } }
+.watch { display: block; max-width: 40rem; margin: 1rem 0; }
+.watch img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }
 .card h3 { margin-top: 0; }
 .card p { margin: 0.4rem 0; }
 .tag {
