@@ -9,7 +9,8 @@
   --teal: #5fd4c4;
   --line: #352e5c;
   --radius: 12px;
-  --max: 46rem;
+  --max: 72rem;
+  --read: 52rem;
 }
 
 * { box-sizing: border-box; }
@@ -28,7 +29,9 @@ body {
 a { color: var(--gold-soft); text-underline-offset: 0.18em; }
 a:hover { color: var(--gold); }
 
-.wrap { max-width: var(--max); margin: 0 auto; padding: 0 1rem; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+/* Long lines are hard to read, so running text keeps a reading width while pictures, cards and tables use the full page */
+main .wrap > p, main .wrap > ul, main .wrap > ol, main .wrap > details, main .wrap > .answer { max-width: var(--read); }
 
 header.site {
   border-bottom: 1px solid var(--line);
@@ -73,7 +76,7 @@ h3 { font-size: 1.15rem; margin: 1.5rem 0 0.4rem; }
 .hero { margin: 1.25rem 0 0.5rem; }
 .hero img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }
 @media (max-width: 639px) { .hero img { aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 50%; } }
-.watch { display: block; max-width: 40rem; margin: 1rem 0; }
+.watch { display: block; max-width: var(--read); margin: 1rem 0; }
 .watch img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }
 .card h3 { margin-top: 0; }
 .card p { margin: 0.4rem 0; }
