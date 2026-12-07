@@ -116,6 +116,7 @@ details[open] summary { margin-bottom: 0.4rem; }
 details p { margin: 0.4rem 0; }
 
 .compare { display: grid; gap: 1rem; margin: 1rem 0 0.5rem; }
+@media (min-width: 640px) { .compare.three { grid-template-columns: repeat(3, 1fr); } }
 figure { margin: 0; }
 figure img {
   display: block;
