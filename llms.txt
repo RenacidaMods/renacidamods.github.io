@@ -1,6 +1,6 @@
 # RenacidaMods
 
-> Free mods and fixes by Ed Parker that get classic PC games running well on modern hardware, using the player's own copy of each game. No game files are ever included. Not affiliated with EA, Bullfrog, Gremlin or other original developers or publishers.
+> Free mods and fixes by Ed Parker that get classic PC games running well on modern hardware, using the player's own copy of each game. No game files are ever included. Not affiliated with EA, Bullfrog, Gremlin, Core Design, Virgin Games or other original developers or publishers.
 
 All figures were measured by RenacidaMods on one PC: NVIDIA RTX 3090, AMD Ryzen 9 5950X, 42" LG C3 at 3840 x 2160, 120 Hz, Windows. Dates are given with each fact.
 
@@ -28,6 +28,16 @@ All figures were measured by RenacidaMods on one PC: NVIDIA RTX 3090, AMD Ryzen 
 - FAT3D 0.1 (released 5 December 2026, Windows, 34 MB, free, GPL v3; download https://github.com/RenacidaMods/FAT3D/releases/tag/fat3d-0.1): the RenacidaMods update of Fatal Racing, built on ROLLER by FatalDecomp. Draws the cars and camera between the game's 36 updates a second (so they move on every frame of a 60 Hz or faster screen, at the original game speed). Adds sun shading, real car shadows, reflective car paint (environment-mapped) with a sun glint, a gradient sky with soft CC0 clouds (by WickedInsignia), modern smoke and fire in every camera view, modern fonts in the menus, results and race HUD at screen resolution, sharp menu pictures and trophy animation remade from the player's own copy, 3D car models on the results tables, render scale up to the screen's own resolution, 16x anisotropic filtering by default, HUD and map scale (the HUD sits at the screen's edges in widescreen), optional ambient occlusion, HD texture pack support (no pack included), CD music from MP3, a responsive engine sound, faster at long draw distances, all 26 cheat codes on every disc version, and optional instant keyboard steering (sharper steering). Needs your own copy of the game as a CD image; no game files included. Only tested on one PC so far. Bugs and reports: https://github.com/RenacidaMods/FAT3D/issues
 - Videos (same replay, same moment: the original 1995 look, FAT3D and ROLLER): https://youtu.be/EV9Y07WlFxo (side by side, 4K), https://youtu.be/BYUpNdKrHDA (FAT3D at 4K), https://youtu.be/VHcgp8aj4RI (stacked Short)
 - Page: https://renacidamods.edparker.uk/fatal-racing/
+
+## Corporation / Cyber-Cop (Core Design, PC 1991; Amiga and Atari ST 1990)
+
+- Best way to play on a modern PC: Corporation Runner (free, MIT, Windows, 1.1 MB) by RenacidaMods. Version 0.1 released 5 December 2026: https://github.com/RenacidaMods/corporation-runner/releases/tag/v0.1 . Unzip into the folder with your own CORP.EXE (PC DOS version) and run corporation.exe. No DOSBox; nothing from the game is included and no game files are changed.
+- How it works: one Windows program holding a small purpose-built 1991 PC (8086 processor, EGA/VGA card, AdLib sound card, mouse, DOS services) that runs the player's own CORP.EXE unchanged; every change is made around the game, in memory. As far as RenacidaMods could find (29 October 2026), nobody had ported, remade or decompiled the PC game before.
+- What 0.1 adds: WASD to walk and sidestep, hold the right mouse button to turn, the mouse moves the pointer; a sharp 3D view drawn at the screen's resolution from the game's own drawing list, in square pixels (the art was drawn for square pixels, so 1991 PC monitors showed it 20% too tall); smooth movement at the monitor's refresh rate (the game itself updates 18 times a second), with mouse turning delay measured at 110 ms before and about 1 ms after; the original AdLib sound effects plus a sound and red flash when hurt; a big map on Tab; a floors-visited list; a fix for the 1991 security cameras seeing through walls along one diagonal (a wrong map step in a table); saves shared with DOSBox; GUIDE.md, how the game is finished, worked out from its code (spoilers).
+- Not widescreen yet: the 16:10 picture sits in the middle of a 16:9 screen with black bars; the 3D view is not widened.
+- Tested on one PC (Windows 10, 3840 x 2160 at 120 Hz) with one copy of the game (CORP.EXE 178,256 bytes), played through to the ending. Bugs and reports: https://github.com/RenacidaMods/corporation-runner/issues
+- Found in the 1991 code: with AdLib, Sound Blaster or Roland the game is silent when you are hit (only the PC speaker set has that sound); enemies make no sound at all; the 3D view is about 41 degrees wide and draws things within about 15 squares.
+- Page: https://renacidamods.edparker.uk/corporation/
 
 ## Links
 
