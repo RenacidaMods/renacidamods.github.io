@@ -38,7 +38,7 @@ All figures were measured by RenacidaMods on one PC: NVIDIA RTX 3090, AMD Ryzen 
 - Tested on one PC (Windows 10, 3840 x 2160 at 120 Hz) with one copy of the game (CORP.EXE 178,256 bytes), played through to the ending. Bugs and reports: https://github.com/RenacidaMods/corporation-runner/issues
 - Found in the 1991 code: with AdLib, Sound Blaster or Roland the game is silent when you are hit (only the PC speaker set has that sound); enemies make no sound at all; the 3D view is about 41 degrees wide and draws things within about 15 squares.
 - Page: https://renacidamods.edparker.uk/corporation/
-- Maps of all 16 floors (05 to 01, the ground floor 00 in three parts, L1 to L8), drawn from the game's own map data, with which security clearance opens which floor, where the eight security terminals are (05, 04, 03, 00 B, L2, L4, L5, L7) and how the game is won: https://renacidamods.edparker.uk/corporation/maps/
+- Maps and cheats: a cheat-sheet map of all 16 floors marking every camera, pressure pad, beam, security terminal, keypad door and item (05 to 01, the ground floor 00 in three parts, L1 to L8), drawn from the game's own map data, with which security clearance opens which floor, where the eight security terminals are (05, 04, 03, 00 B, L2, L4, L5, L7) and how the game is won: https://renacidamods.edparker.uk/corporation/maps/
 
 ## Videos (YouTube, @renacidamods)
 
