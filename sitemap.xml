@@ -1,7 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://renacidamods.edparker.uk/</loc><lastmod>2026-12-08</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://renacidamods.edparker.uk/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://renacidamods.edparker.uk/magic-carpet-2/</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://renacidamods.edparker.uk/fatal-racing/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://renacidamods.edparker.uk/corporation/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://renacidamods.edparker.uk/fatal-racing/</loc><lastmod>2026-12-15</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/EV9Y07WlFxo/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Fatal Racing (1995): the original, FAT3D and ROLLER, same replay side by side in 4K</video:title>
+      <video:description>The same Fatal Racing replay three ways, frame for frame: the original 1995 look, FAT3D 0.1 and ROLLER.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/EV9Y07WlFxo</video:player_loc>
+      <video:duration>48</video:duration>
+      <video:publication_date>2026-12-05T16:14:01+00:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/BYUpNdKrHDA/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Fatal Racing in 4K: FAT3D, the 1995 racer tuned for modern PCs</video:title>
+      <video:description>A Fatal Racing replay in FAT3D 0.1 at 4K: widescreen, sun shading, car shadows, shiny paint, modern smoke and fire.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/BYUpNdKrHDA</video:player_loc>
+      <video:duration>48</video:duration>
+      <video:publication_date>2026-12-05T16:13:55+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url><loc>https://renacidamods.edparker.uk/corporation/</loc><lastmod>2026-12-15</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/PjFHFptBAbA/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Corporation (1991, PC): all 16 floor maps + play it in 4K with WASD and mouse (free)</video:title>
+      <video:description>Every floor of Corporation (Core Design, 1991; Cyber-Cop), drawn from the game's own map data, with a chapter for each floor.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/PjFHFptBAbA</video:player_loc>
+      <video:duration>253</video:duration>
+      <video:publication_date>2026-12-14T16:13:39+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url><loc>https://renacidamods.edparker.uk/corporation/maps/</loc><lastmod>2026-12-15</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/PjFHFptBAbA/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Corporation (1991, PC): all 16 floor maps + play it in 4K with WASD and mouse (free)</video:title>
+      <video:description>Every floor of Corporation (Core Design, 1991; Cyber-Cop), drawn from the game's own map data, with a chapter for each floor.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/PjFHFptBAbA</video:player_loc>
+      <video:duration>253</video:duration>
+      <video:publication_date>2026-12-14T16:13:39+00:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
